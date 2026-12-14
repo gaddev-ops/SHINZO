@@ -1,0 +1,16 @@
+SHINZO — Étape 70 : fondations du cycle Commencer / Terminer
+
+Modifications :
+- src/data/driver.ts : migration SQLite non destructive v2 -> v3, colonne started_at, lecture/écriture.
+- src/data/driver.web.ts : valeur par défaut startedAt lors de la lecture des anciennes tâches web.
+- src/data/store.tsx : startTask(id) et finishTask(id), validation des transitions, événements d’historique.
+- Le modèle src/domain/types.ts vient de l’étape 69 (in_progress et startedAt facultatif).
+
+IMPORTANT : le composant d'interface utilise encore toggleComplete, et les notifications / statistiques
+restent à adapter. Cette archive est une étape de développement, PAS une version prête pour APK.
+Ne pas écraser directement la version installée ou le projet PC opérationnel.
+Archive de départ : l'ancien export, qui n'a PAS le package com.shinzo.app ni la liaison Expo projectId.
+Sauvegarder le dossier actuel du PC avant fusion de fichiers.
+
+Aucune donnée n’est supprimée par la migration : ALTER TABLE ajoute une colonne nullable.
+Les tests Android sur appareil et TypeScript n'ont pas été exécutés dans cet environnement.

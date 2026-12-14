@@ -1,0 +1,93 @@
+{
+  "expo": {
+    "name": "SHINZO",
+    "slug": "frontend",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "shinzo",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.shinzo.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#111820"
+      },
+      "package": "com.shinzo.app",
+      "versionCode": 2,
+      "permissions": [
+        "android.permission.SCHEDULE_EXACT_ALARM"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-image.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#111820"
+        }
+      ],
+      "expo-font",
+      "expo-image",
+      "expo-secure-store",
+      "expo-web-browser",
+      "expo-status-bar",
+      [
+        "expo-notifications",
+        {
+          "color": "#356C91",
+          "icon": "./assets/images/notification-icon.png",
+          "sounds": [
+            "./assets/sounds/shinzo_before.wav",
+            "./assets/sounds/shinzo_start.wav",
+            "./assets/sounds/shinzo_late.wav",
+            "./assets/sounds/shinzo_deadline.wav",
+            "./assets/sounds/shinzo_review.wav",
+            "./assets/sounds/shinzo_task_begin.wav",
+            "./assets/sounds/shinzo_task_finish.wav"
+          ]
+        }
+      ],
+      "expo-sqlite",
+      "@react-native-vector-icons/feather",
+      "@react-native-community/datetimepicker",
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "ShinzoToday",
+              "label": "SHINZO - Aujourd’hui",
+              "description": "Mes tâches et leur progression, avec Commencer et Terminer",
+              "minWidth": "280dp",
+              "minHeight": "260dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 4,
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "gad_dev",
+    "extra": {
+      "eas": {
+        "projectId": "ffb982af-6c58-4561-a9f2-abb1d144d3ac"
+      }
+    }
+  }
+}
